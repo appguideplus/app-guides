@@ -7,7 +7,7 @@
 ## 픽팍부터 시작하기
 
 
-링크 저장과 기기 다운로드의 차이부터 파일 정리·재생까지, 화면과 함께 확인하세요. 한국어·영어·일본어·중국어 안내를 제공합니다.
+클라우드 저장과 기기 다운로드의 차이부터 파일 정리·재생까지, 화면과 함께 확인하세요. 한국어·영어·일본어·중국어 안내를 제공합니다.
 
 
 **[픽팍 사용법 읽기](https://github.com/appguideplus/pikpak-guides/blob/main/README.md)** · [초대코드 입력 방법과 무료 프리미엄 혜택](https://appguideplus.com/ko/pikpak-free-premium/?utm_source=github)
@@ -18,7 +18,9 @@
 
 ## 첫 할인과 갱신 비용을 비교하기
 
-월 환산 가격만으로는 다음 결제액을 알기 어렵습니다. [구독료 비교 계산기](https://appguideplus.com/ko/tools/subscription-cost/?utm_source=github)에 두 플랜의 첫 결제 총액·기간, 갱신 총액·기간을 입력하면 같은 이용 기간에 필요한 선결제 합계를 비교할 수 있습니다.
+월 환산 가격만으로는 다음 결제액을 알기 어렵습니다. [구독료 비교 계산기](https://appguideplus.com/ko/tools/subscription-cost/?utm_source=github)에서 NordVPN Basic·Complete와 Surfshark Starter·One 중 두 상품과 12·27·36개월을 선택하면, 가격을 입력하지 않고 같은 기간의 선결제 합계를 비교할 수 있습니다.
+
+2026-10-23에 확인한 한국 원화 세전 가격 기록이며 실시간 견적은 아닙니다. 다른 구독이나 가격은 ‘다른 가격을 직접 입력해 비교’를 열어 첫 결제·갱신 총액과 개월 수를 입력하세요.
 
 - 갱신 횟수 = 올림(최대(0, 비교 개월 − 첫 이용 개월) ÷ 갱신 개월)
 - 선결제 합계 = 첫 결제 총액 + 갱신 횟수 × 갱신 총액
@@ -96,7 +98,7 @@
 ## PikPak 가입·장기 보관 전에 확인
 
 
-[약관·개인정보: 로그 보관, 계정 공유와 파일 삭제 조건](https://appguideplus.com/ko/pikpak/terms-and-privacy/?utm_source=github) — 개인 공간과 노로그 보장은 다릅니다. 정지·삭제 조건과 중요한 원본의 별도 보관을 확인하세요.
+[약관·개인정보: 로그 보관, 계정 공유와 파일 삭제 조건](https://appguideplus.com/ko/pikpak/terms-and-privacy/?utm_source=github)에서 확인하세요. 개인 공간과 노로그 보장은 다릅니다. 정지·삭제 조건과 중요한 원본의 별도 보관을 확인하세요.
 
 
 공식 문서 확인: 2026-10-08.
