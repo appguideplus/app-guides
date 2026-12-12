@@ -8,9 +8,9 @@
 
 ## 픽팍부터 시작한다면
 
-파일 하나를 저장하고 재생하는 방법부터 살펴보세요.
+처음이라면 가입할 때 초대코드를 어디에 입력하는지 확인하세요. 이미 계정이 있다면 [첫 파일 저장하기](https://appguideplus.com/ko/pikpak-guide/?utm_source=github#first-file-walkthrough)부터 보세요.
 
-**[PikPak 6개 언어 안내](https://github.com/appguideplus/pikpak-guides#readme)** · [초대코드 79099748 사용 방법](https://appguideplus.com/ko/pikpak-free-premium/?utm_source=github)
+**[PikPak 가이드와 언어별 가입 안내](https://github.com/appguideplus/pikpak-guides#readme)** · [초대코드 79099748 사용 방법](https://appguideplus.com/ko/pikpak-free-premium/?utm_source=github)
 
 ## 필요한 안내 고르기
 
@@ -43,11 +43,11 @@
 - [PikPak Premium 만료 후 파일 보관](https://appguideplus.com/ko/pikpak/expiry/?utm_source=github)
 - [여행 eSIM으로 인증 문자·전화를 받을 수 있나요?](https://appguideplus.com/ko/guides/esim-sms/?utm_source=github)
 - [NordVPN 자동 갱신 해지와 환불](https://appguideplus.com/ko/nordvpn/cancel-and-refund/?utm_source=github)
-- [楽天のキャンセル・ポイントとクーポンの返還](https://appguideplus.com/ja/rakuten-coupons/cancellation/?utm_source=github)
+- [라쿠텐 취소 시 포인트와 쿠폰 환급 · 일본어](https://appguideplus.com/ja/rakuten-coupons/cancellation/?utm_source=github)
 - [픽팍 Premium 가격·구매·갱신](https://appguideplus.com/ko/pikpak/premium-purchase/?utm_source=github)
 - [클라우드 용도와 3년·5년 비용](https://appguideplus.com/ko/pcloud/cloud-storage-comparison/?utm_source=github)
 - [일본 여행 eSIM 용량·무제한·핫스팟](https://appguideplus.com/ko/saily/japan-esim/?utm_source=github)
-- [楽天買いまわりの計算（日本語）](https://appguideplus.com/ja/rakuten-coupons/points-and-marathon/?utm_source=github)
+- [라쿠텐 여러 상점 구매 시 포인트 계산 · 일본어](https://appguideplus.com/ja/rakuten-coupons/points-and-marathon/?utm_source=github)
 - [약관·개인정보: 로그 보관, 계정 공유와 파일 삭제 조건](https://appguideplus.com/ko/pikpak/terms-and-privacy/?utm_source=github)
 
 </details>
@@ -56,4 +56,4 @@
 
 일부 웹 안내에는 제휴 링크가 포함됩니다. 해당 링크를 통한 구매·가입으로 운영자가 수수료를 받을 수 있습니다. AppGuide+는 독립 가이드입니다.
 
-[사이트 소개](https://appguideplus.com/ko/about/?utm_source=github) · 편집: 2026-10-23
+[사이트 소개](https://appguideplus.com/ko/about/?utm_source=github)
